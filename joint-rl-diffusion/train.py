@@ -102,7 +102,7 @@ def load_config():
     parser.add_argument("--config_name", type=str, default="image_reward", help="which training config to use")
     args = parser.parse_args()
     # mapping from config name to config path
-    config_mapping = {"image_reward": "/machine-learning/trainer/ppytorch/synthesis/rl_release_code/configs/imagereward_train_configs.yaml"}
+    config_mapping = {"image_reward": "./configs/imagereward_train_configs.yaml"}
     # config_mapping = {"image_reward":  "./configs/imagereward_train_configs.yaml"}
     with open(config_mapping[args.config_name]) as file:
         config_dict= yaml.safe_load(file)
